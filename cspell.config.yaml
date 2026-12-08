@@ -1,0 +1,30 @@
+version: "0.2"
+ignorePaths:
+  - .devcontainer/
+  - .git/
+  - .gitignore
+dictionaryDefinitions: []
+dictionaries: []
+words:
+  - appdir
+  - artcraft
+  - Bitwarden
+  - Cardhop
+  - dockitems
+  - dockutil
+  - elliotweiser
+  - fgrep
+  - geerlingguy
+  - hostkey
+  - makefile
+  - mkdocs
+  - NOPASSWD
+  - pandoc
+  - sevenzip
+  - Sikarugir
+  - skitch
+  - softwareupdate
+ignoreWords: []
+import:
+  - en-GB
+language: en-GB

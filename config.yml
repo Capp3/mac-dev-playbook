@@ -1,0 +1,119 @@
+---
+configure_dotfiles: true
+configure_terminal: true
+configure_osx: true
+
+# Set to 'true' to configure the Dock via dockutil.
+configure_dock: true
+dockitems_remove:
+  - Launchpad
+  - TV
+  - Podcasts
+  - 'App Store'
+dockitems_persist: []
+# - name: "Sublime Text"
+#   path: "/Applications/Sublime Text.app/"
+#   pos: 5
+
+configure_sudoers: false
+sudoers_custom_config: ""
+# Example:
+# sudoers_custom_config: |
+#   # Allow users in admin group to use sudo with no password.
+#   %admin ALL=(ALL) NOPASSWD: ALL
+
+dotfiles_repo: https://github.com/Capp3/dotfiles.git
+dotfiles_repo_accept_hostkey: true
+dotfiles_repo_local_destination: ~/dotfiles
+dotfiles_repo_version: master # Replace with your default branch
+dotfiles_files:
+  - .zshrc
+  - .gitignore
+  - .inputrc
+  - .osx
+
+homebrew_installed_packages:
+  # - ansible # Installed via Pip.
+  - autoconf
+  - bash-completion
+  - git
+  - gh
+  - gpg
+  - node
+  - ssh-copy-id
+  - openssl
+  - wget
+  - zsh-history-substring-search
+  - pandoc
+  - prettier
+  - tree
+  - ruff
+  - sevenzip
+
+homebrew_taps: []
+
+homebrew_cask_appdir: /Applications
+homebrew_cask_apps:
+  - docker
+  - firefox
+  - google-chrome
+  - handbrake
+  - adobe-acrobat-reader
+  - disk-inventory-x
+  - cursor
+  - docker-desktop
+  - font-sauce-code-pro-nerd-font
+  - font-meslo-lg-nerd-font
+  - drawio
+  - github
+  - private-internet-access
+  - remote-desktop-manager
+  - skitch
+  - visual-studio-code
+  - vlc
+  - tailscale-app
+  - angry-ip-scanner
+  - logitech-options
+  - artcraft-launcher
+  - heroic
+
+# See `geerlingguy.mac.mas` role documentation for usage instructions.
+mas_installed_apps:
+  - { id: 497799835, name: "Xcode" }
+  - { id: 1352778147, name: "Bitwarden" }
+  - { id: 310633997, name: "WhatsApp" }
+  - { id: 975937182, name: "Fantastical - Calendar" }
+  - { id: 1290358394, name: "Cardhop - Contacts" }
+  - { id: 472226235, name: "LanScan" }
+  - { id: 955981476, name: "SimCity™: Complete Edition" }
+  - { id: 876529098, name: "StockSpy Realtime Stocks Quote" }
+
+mas_email: ""
+mas_password: ""
+
+osx_script: "~/.osx --no-restart"
+
+# Install packages from other package managers.
+# Note: You are responsible for making sure the required package managers are
+# installed, eg. through homebrew.
+composer_packages: []
+# - name: drush
+#   state: present # present/absent, default: present
+#   version: "^8.1" # default: N/A
+gem_packages: []
+# - name: bundler
+#   state: present # present/absent/latest, default: present
+#   version: "~> 1.15.1" # default: N/A
+npm_packages: []
+# - name: webpack
+#   state: present # present/absent/latest, default: present
+#   version: "^2.6" # default: N/A
+pip_packages:
+  - name: mkdocs
+    state: latest # present/absent/latest, default: present
+#   version: "0.16.3" # default: N/A
+
+# Set to 'true' to configure Sublime Text.
+configure_sublime: false
+
+post_provision_tasks: []
